@@ -1,0 +1,6 @@
+{
+  "name": "APEX GT — 3D Circuit Racing",
+  "description": "A 3D circuit racing game with realistic tire slip, weight transfer, and three diverse tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
